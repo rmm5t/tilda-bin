@@ -1,5 +1,7 @@
 #!/usr/bin/env bash -x
 
 bu-gems rubocop
-bundle exec rubocop --regenerate-todo
+if test -f ".rubocop_todo.yml"; then
+  bundle exec rubocop --regenerate-todo
+fi
 sync-rubocop
