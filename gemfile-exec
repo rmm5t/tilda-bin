@@ -51,6 +51,6 @@ do
   echo -e "${GREEN}----------------------------------------------------------------------${NC}"
   echo
   export BUNDLE_GEMFILE="$gemfile"
-  bundle check || bundle install --path vendor
+  bundle check || bundle install
   bundle exec ${command}
 done
